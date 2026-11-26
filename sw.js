@@ -1,9 +1,11 @@
-const CACHE_NAME = "aura-store-v1";
+const CACHE_NAME = "aura-store-v2";
 const ASSETS = [
   "./",
   "./index.html",
   "./style.css",
-  "./manifest.json"
+  "./manifest.json",
+  "./imagens/android-chrome-192x192.png",
+  "./imagens/android-chrome-512x512.png"
 ];
 
 self.addEventListener("install", (event) => {

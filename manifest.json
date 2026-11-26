@@ -1,24 +1,22 @@
 {
-  "name": "Nome do Meu App",
-  "short_name": "MeuApp",
-  "start_url": "/",
+  "name": "STYLE SHOP",
+  "short_name": "STYLE SHOP",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "theme_color": "#111111",
   "icons": [
     {
-      "src": "imagem/android-chrome-192x192.png",
+      "src": "./imagens/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-    },
-    {
-      "src": "imagem/android-chrome-512x512.png",
+      "src": "./imagens/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any maskable"
     }
   ]
 }
